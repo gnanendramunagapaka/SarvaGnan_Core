@@ -1,0 +1,6 @@
+{
+  "name": "SarvaGnan",
+  "description": "Adaptive AI Lifestyle Operating System incorporating organic wellness across Food, Body Care, Physical Health, Mental Wellness, and Eco-Living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
